@@ -1,6 +1,6 @@
 Name:		rpmmon
 Version:	0.6.3
-Release:	10
+Release:	11
 Summary:	Helps you build better RPMs
 License:	GPL
 Group:		Development/Other
@@ -38,9 +38,9 @@ Later on, this tool has grown to support additional features:
 %setup -q -c -T -D
 cp %{SOURCE0} %{name}
 cp %{SOURCE1} tutorial.html
-%patch0
-%patch1 -p1 -b .maintdb
-%patch2 -p0
+%patch 0
+%patch 1 -p1 -b .maintdb
+%patch 2 -p0
 
 %build
 
